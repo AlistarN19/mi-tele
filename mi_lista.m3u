@@ -957,6 +957,8 @@ http://190.60.60.114:8000/play/a00r/index.m3u8
 http://181.232.188.21:8282/play/a022/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)[Opc.3]
 http://190.108.83.69:8000/play/a08l/index.m3u8
+#EXTINF:-1 tvg-id="AmericaTV.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="Argentina",America TV [YouTube]
+https://www.youtube.com/watch?v=zcWXboTnous
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="Argentina", Canal 2 Misiones (Misiones)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bd2afET.png" group-title="Argentina", Canal 3 Las Heras [No 24/7](Santa Cruz)
@@ -1004,7 +1006,7 @@ https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yYExcq1.jpg" group-title="Argentina", Canal 11 de la Costa [No 24/7](Mar de Ajó - Buenos Aires)
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VYcTRbd.png" group-title="Argentina", Canal 12 Puerto Madryn (Chubut)
-https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
+https://nd106.republicaservers.com/hls/c7827/index.m3u8
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD
 http://190.108.83.69:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD [Opc.2]
@@ -1368,7 +1370,7 @@ http://190.104.15.135/0.ts
 #EXTINF:-1 tvg-logo="" group-title="Bolivia",Red Chuquisaqueña
 https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="Bolivia",Bolivia TV SD
-http://200.59.191.177:8000/play/a0m4/index.m3u8?hls
+http://167.250.133.214:8000/play/a026
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="Bolivia",Bolivia TV  HD [Opc.3]
 http://190.181.61.93:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="Bolivia",Bolivia TV 7.1 [Daylimotion]
@@ -2073,7 +2075,7 @@ http://201.240.104.137:8000/play/a088/index.m3u8
 #EXTINF:-1 tvg-id="TNT.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",TNT HD [Opc.3]
 http://190.60.60.114:8000/play/a02n/index.m3u8
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine / Películas Premium",HBO HD
-http://38.7.195.44:8000/play/a0g4
+http://190.60.60.114:8000/play/a04d/index.m3u8
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine / Películas Premium",HBO HD [Opc.2]
 http://181.79.87.131:8000/play/a0ei/index.m3u8
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine / Películas Premium",HBO HD [Opc.3]
@@ -2195,7 +2197,7 @@ http://186.33.1.71:8000/play/a0ij/index.m3u8
 #EXTINF:-1 tvg-id="Space.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Cine / Películas Premium",Space HD
 http://45.228.234.62:8000/play/a06x/index.m3u8
 #EXTINF:-1 tvg-id="Space.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space HD [Opc.2]
-http://190.108.83.69:8000/play/a04e/index.m3u8
+http://201.240.104.137:8000/play/space/index.m3u8
 #EXTINF:-1 tvg-id="Space.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space HD [Opc.3]
 http://45.130.161.15:8000/play/a04l/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD
@@ -2247,7 +2249,7 @@ http://45.167.1.136:8000/play/a02s
 #EXTINF:-1 tvg-id="TCM.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/QpDkrmT.png",TCM SD (Opc.3)
 http://186.148.182.83:8000/play/a09e/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="Cine / Películas Premium",A3Cine HD
-http://69.30.249.42:8002/play/a001
+http://45.166.93.156:9999/play/a00h/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="Cine / Películas Premium",A3Cine SD [Opc.2]
 http://45.5.117.57:8200/play/a0hq/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="Cine / Películas Premium",A3Cine SD [Opc.3]
@@ -2259,13 +2261,13 @@ http://181.79.92.47:18000/play/a01n/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_rewind.png" group-title="Cine / Películas Premium",FMH reWIND [Opc.2]
 http://190.60.39.218:8000/play/a01z/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_rewind.png" group-title="Cine / Películas Premium",FMH reWIND [Opc.3]
-http://181.225.96.99:8000/play/a01z/index.m3u8
+http://190.60.39.219:8000/play/a01z/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_flashback.png" group-title="Cine / Películas Premium",FMH FlashBack
 http://201.186.41.99:8001/play/a06m/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="Cine / Películas Premium",FMH Movies
 http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="Cine / Películas Premium",FMH Movies [Opc.2]
-http://45.172.92.111:8000/play/a038/index.m3u8
+http://201.186.41.99:8001/play/a06e/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="Cine / Películas Premium",FMH Movies [Opc.3]
 http://38.210.105.10:8000/play/a07s/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png" group-title="Cine / Películas Premium",FMH Family
@@ -2292,8 +2294,6 @@ http://200.60.124.25:8000/play/a0kp/index.m3u8
 http://177.93.43.241:4567/play/bollywood
 #EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",OSN TV Movies Holliwood HD
 http://109.127.93.226:50107/play/a019
-#EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",Canal Holliwood BR HD
-http://144.64.90.239:8003/play/a00q/index.m3u8
 #EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.1]
 http://186.148.196.100:8000/play/a01p
 #EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.2]
@@ -3375,6 +3375,8 @@ https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://v2.tustreaming.cl/fantasiatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/planetaTV-music.png" group-title="Música",Planeta TV [No 24/7](Chile)
 https://tls-cl.cdnz.cl/planetatv/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="Música", La Perla Radio TV (Ecuador) [Not 24/7]
+https://eu1.servers10.com:8081/8068/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a97MaV2.png" group-title="Música", Radio Monumental TV (Ecuador) [Not 24/7]
 https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JqaW7Ei.png" group-title="Música",MegaBox (Nicaragua) [No 24/7]
@@ -3430,7 +3432,7 @@ http://186.148.184.22:8000/play/a0i6/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sky_Sport_1_DE_Logo_2020.svg/960px-Sky_Sport_1_DE_Logo_2020.svg.png" group-title="Sky Sports",Sky Sports F1
 http://157.100.9.51:8000/play/a25q
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/0Wqdtb7VjWAc4Q==/c01bd1fb-966f-47e7-b382-fbbf9889e620/CHgQeDoFMS4xLjlAAQ==" group-title="FOX",FOX (TUBI CEAM)
-https://b.tubi1.apollo.adrise.io/live/fox-2-j8fvmx.m3u8
+https://d.tubi1.apollo.adrise.io/live/fox-tubi-ydqrsr.m3u8
 #EXTINF:-1 group-title="FOX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png", Fox (TUBI Internacional)
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="FOX",FOX
