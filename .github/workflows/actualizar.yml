@@ -5,12 +5,16 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: lista
+  cancel-in-progress: false
 jobs:
   unir:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 unir.py
+      - run: python3 animax.py --merge mi_lista.m3u
       - run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"

@@ -7595,3 +7595,18 @@ https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/trace-latina/encrypted.m3u8
 #EXTINF:-1 group-title="TV PREMIUM",VIAJAR
 https://d3s7x6kmqcnb6b.cloudfront.net/d/distro001a/VVP0MGDRUILC8BDR6S0M/hls3/now,-1m/m.m3u8
+
+# ===== ANIMAX LATINO (auto) =====
+#EXTINF:-1 tvg-id="animax-latino-principal" tvg-name="Animax Latino" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-latino.png?v=3" group-title="Animax",Animax Latino
+https://animaxlatino.ai.studio/api/hls-proxy?token=eyJ1cmwiOiJodHRwczovL2lwbGF5ZXJobHMuY29tL3N0cmVhbS9nU09NT3RSdjNWaUgxeGFvNHpkMGdBL2tqaGhpdWFoaXVoZ2loZGYvMTc5NzA4Mjg0OS8zNTY1MzE4NC9tYXN0ZXIubTN1OCIsInJlZmVyZXIiOiJodHRwczovL2lwbGF5ZXJobHMuY29tLyIsImV4cCI6MTc5NzA0Njg0OTQxMH0.4fO2b3oMvOt2IRXk3UeC5JTwyNxsV2Uvk3eD96vWmcQ
+#EXTINF:-1 tvg-id="animax-clasicos-24-7" tvg-name="Animax Clásico" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-clasico.png?v=4" group-title="Animax",Animax Clásico
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL2FyY2hpdmUub3JnL2Rvd25sb2FkL3NhYmVyLW1hcmlvbmV0dGUtai1hZ2Fpbi1sYXRpbm8vU2FiZXIlMjBNYXJpb25ldHRlJTIwSiUyMEFnYWluJTIwQ2FwJTIwMDUubXA0IiwicmVmZXJlciI6Imh0dHBzOi8vYXJjaGl2ZS5vcmcvIiwiZXhwIjoxNzk3MDUxMjU4MzAzfQ.ikNgU834HSFkUWDb0JyW1XHUgZyR0-e6duk_vGsLmpU
+#EXTINF:-1 tvg-id="animax-max-24-7" tvg-name="Animax MAX" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-max.png?v=5" group-title="Animax",Animax MAX
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovLzJkbmNwaDRuNXUubXhjb250ZW50Lm5ldC92Mi9ubDF3cjA5NGhtd2xxMC5tcDQ_cz1IS3d4R21rNDZtY29ZUDN5Z0hYbXRRJmU9MTc5NzA2MTA3MCZfdD0xNzk3MDQ3MzUxIiwicmVmZXJlciI6Imh0dHBzOi8vbXhkcm9wLmNsaWNrLyIsImV4cCI6MTc5NzA0NjY2OTA1Mn0._r0JPeKJ9hypk2QESBepGfuCbBtQG56r8XTi_hSzfY4
+#EXTINF:-1 tvg-id="animax-movies-24-7" tvg-name="Animax Movies" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-movies.png?v=5" group-title="Animax",Animax Movies
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL3ZpZGNhY2hlLm5ldDo4MTYxL2EyMDI2MTIxMVg3cjM4QkVoSXg2L3ZpZGVvLm1wNCIsInJlZmVyZXIiOiJodHRwczovL3d3dy55b3VydXBsb2FkLmNvbS8iLCJleHAiOjE3OTcwNDc0Nzg1OTN9.kY-Jp-JW3oiDiKMblgoofj4E2dAxYxHhYmM6cCyZn_0
+#EXTINF:-1 tvg-id="animax-kpop-jpop-24-7" tvg-name="Animax K-POP and J-POP!" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-kpop-jpop.png?v=4" group-title="Animax",Animax K-POP and J-POP!
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL2FyY2hpdmUub3JnL2Rvd25sb2FkL3lvYXNvYmktb2ZmaWNpYWwtbXVzaWMtdmlkZW9fMjAyNTEyL1lPQVNPQkklRTMlODAlOEMlRTMlODIlQTIlRTMlODMlODklRTMlODMlOTklRTMlODMlQjMlRTMlODMlODElRTMlODMlQTMlRTMlODMlQkMlRTMlODAlOERPZmZpY2lhbCUyME11c2ljJTIwVmlkZW8ubXA0IiwicmVmZXJlciI6Imh0dHBzOi8vYXJjaGl2ZS5vcmcvIiwiZXhwIjoxNzk3MDUxMTg5MjEzfQ.bySTs0KpAoK42o1M-_JJ0GkDPl49Skx1vMV7sHYJvq0
+#EXTINF:-1 tvg-id="animax-doramas-24-7" tvg-name="Animax Doramas" tvg-logo="https://animaxlatino.ai.studio/assets/logos/animax-doramas.png?v=4" group-title="Animax",Animax Doramas
+https://animaxlatino.ai.studio/api/stream?token=eyJ1cmwiOiJodHRwczovL3ZkMzU4Lm9rY2RuLnJ1Lz9leHBpcmVzPTE3OTcxMjYwNjYwNjcmc3JjSXA9MzQuOTYuNDkuOTUmcHI9MTAmc3JjQWc9Q0hST01FJm1zPTE3OC4yMzcuMjMuMTIzJnR5cGU9MyZzaWc9WUVqWEQ2M1lpZUUmY3Q9MCZ1cmxzPTE4NS4yMjYuNTUuNDAmY2xpZW50VHlwZT0wJmlkPTcxMzQ2NDM1NTQ4MzIiLCJyZWZlcmVyIjoiaHR0cHM6Ly9vay5ydS8iLCJleHAiOjE3OTcwNDY4NjU2Nzh9.qGxQPSAhgbvCX43fhOt0QKT28tdE9ydLdXA-IMdbk60
+# ===== FIN ANIMAX =====
