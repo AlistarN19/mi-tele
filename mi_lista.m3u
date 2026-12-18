@@ -524,8 +524,8 @@ https://mdstrm.com/live-stream-playlist/6952dc88cb62083467eb6ab4.m3u8
 https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia", Teleantioquia HD (Antioquia / Regional) [Opc.2]
 http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia", Teleantioquia HD (Antioquia / Regional) [Opc.3]
-http://38.134.250.110:8000/play/a012/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia", Teleantioquia SD (Antioquia / Regional) [Opc.3]
+http://38.236.104.251:51002/play/a03j/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3qxBDhV.png" group-title="Colombia", Canal PyC HD (Ibagué)
 https://183.giatvcdn.com/ssh101/ssh101/pyctelevision/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dYhnVoV.png" group-title="Colombia", Telebolívar HD [No 24/7] (Bolívar)
@@ -571,7 +571,7 @@ http://190.60.60.43:7081/play/a04h/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia", CNC Valledupar HD [Opc.2]
 http://190.61.40.70:7085/play/a0aj/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia", CNC Valledupar HD [Opc.3]
-http://45.172.218.130:8000/play/a17i/index.m3u8
+http://38.190.4.166:8000/play/a09x/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia", CNC Medellin HD
 http://181.78.71.71:18000/play/a0ci/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia", CNC Medellin HD [Opc.2]
@@ -596,7 +596,7 @@ https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/27Pzdvw/cropped-TELESANGIL-LOGO-1.png" group-title="Colombia", Telesangil HD [No 24/7](San Gil - Santander)
 https://183.giatvcdn.com/ssh101/ssh101/telesangil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="Colombia",HOGAR TV
-http://190.60.39.218:8000/play/a02o/index.m3u8
+http://191.97.55.72:8000/play/a021/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="Colombia",HOGAR TV [Opc.2]
 http://181.78.21.171:8000/play/a02h/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="Colombia",HOGAR TV [Opc.3]
@@ -867,8 +867,6 @@ https://redirector.dps.live/hls/13cl/playlist.m3u8?ChileTv
 http://201.240.104.137:8000/play/trece/index.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/IQV0g8fKimSFNmcRBOrvnOUKGt8LN27CxAekNEOpLUw2SOyoQ22ucYKkx7lCfCJRS-Y" group-title="Chile",13 GO HD (Nacional)
 https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/13i_2018.png/500px-13i_2018.png" group-title="Chile",13 Internacional HD (Nacional)
-https://redirector.dps.live/hls/13intav/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m0SuwMU.png" group-title="Chile", 13 Realidades HD (Nacional)
 https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RTzFmAi.png" group-title="Chile", 13 POP HD (Nacional)
@@ -880,7 +878,7 @@ https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN HD (Nacional)
 https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN HD (Nacional)[Opc.2]
-http://190.119.168.226:4000/play/a0e4/index.m3u8
+http://190.119.112.28:8000/play/a05w/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN HD (Nacional)[Opc.3]
 http://181.225.68.39:20600/play/a03f/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN HD (LOCAL)
@@ -1838,16 +1836,16 @@ https://janimotion.com/hls/janimotion/index.m3u8
 http://146.19.49.197:81/live/loco.m3u8
 #EXTINF:-1 tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Segunda señal [No 24/7]
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
-#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Sereno TV [No 24/7]
+#EXTINF:-1 tvg-id="" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Sereno TV [No 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://serenotv.com/canal/canal-locomotion/
-https://serenotv.com/canal-locomotion.m3u8
-#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion 90 - Sereno TV [No 24/7]
+https://serenotv.com/canal-locomotion.m3u8?t=1797579665.Nol-T_3k33CH_khjQCVn-Q
+#EXTINF:-1 tvg-id="" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion 90 - Sereno TV [No 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://serenotv.com/canal/canal-locomotion-90/
-https://serenotv.com/canal-locomotion-90.m3u8
+https://serenotv.com/canal-locomotion-90.m3u8?t=1797579911.JheDX5IBMpYEkXl6tWHLyo
 #EXTINF:-1 tvg-logo="http://animezonetv.net/aztv.png" group-title="Anime",AnimeZone TV [No 24/7](América Latina)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
@@ -2166,7 +2164,7 @@ http://45.130.161.15:8000/play/a03j/index.m3u8
 #EXTINF:-1 tvg-id="UniversalComedy.ni" tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="Cine / Películas Premium",Universal Comedy SD [Opc.2]
 http://192.141.98.91:8000/play/a209/index.m3u8
 #EXTINF:-1 tvg-id="UniversalComedy.ni" tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="Cine / Películas Premium",Universal Comedy HD [Opc.3]
-http://187.245.231.227:8000/play/a0ou/index.m3u8
+http://38.236.184.24:8000/play/a059/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCrime.ni" tvg-logo="https://i.imgur.com/OwSlGMu.png" group-title="Cine / Películas Premium",Universal Crime HD
 http://45.228.234.62:8000/play/a05v/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCrime.ni" tvg-logo="https://i.imgur.com/OwSlGMu.png" group-title="Cine / Películas Premium",Universal Crime HD [Opc.2]
@@ -2232,7 +2230,7 @@ http://181.78.4.253:11003/play/a0cq/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner Channel HD [Opc.2]
 http://201.240.104.137:8000/play/wch/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner Channel SD [Opc.3]
-http://45.5.116.228:8000/play/a07j/index.m3u8
+http://191.97.62.126:9000/play/a076/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD
 http://186.148.196.100:8000/play/a02o
 #EXTINF:-1 tvg-id="Cinecanal.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD [Opc.2]
@@ -2308,7 +2306,7 @@ http://45.130.161.15:8000/play/a04l/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD
 http://186.148.196.67:8800/play/a0gx
 #EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD [EN/LAT] [Opc.2]
-http://190.119.168.226:4000/play/a0e1/index.m3u8
+http://181.119.233.211:8000/play/a02r
 #EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD [Opc.3]
 http://186.148.196.51:8000/play/a01x
 #EXTINF:-1 tvg-id="FX.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",FX SD
@@ -2330,9 +2328,9 @@ http://186.148.175.138:8000/play/a055
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="Cine / Películas Premium",Azteca Cinema HD [Opc.3]
 http://186.148.196.100:8000/play/a013
 #EXTINF:-1 tvg-id="DePelicula.sv" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Cine / Películas Premium",De Película SD
-http://190.119.168.226:4000/play/a0dg/index.m3u8
+http://209.14.98.42:8000/play/a0x0/index.m3u8
 #EXTINF:-1 tvg-id="DePelicula.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/aksM8pa.png",De Película HD [Opc.2]
-http://190.83.9.222:8000/play/ca049/index.m3u8
+http://181.119.177.253:8000/play/a0dr/index.m3u8
 #EXTINF:-1 tvg-id="DePelicula.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/aksM8pa.png",De Película SD [Opc.3]
 http://167.249.29.104:8000/play/a09j/index.m3u8
 #EXTINF:-1 tvg-id="CineMexicano.gt" tvg-logo="https://i.imgur.com/qHtOVRO.png" group-title="Cine / Películas Premium",CINE MEXICANO HD
