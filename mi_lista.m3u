@@ -861,10 +861,12 @@ http://205.235.6.29:8000/play/a10w/index.m3u8?hls
 http://181.79.87.130:8000/play/a0cy/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión Deportes (Nacional) [Geo-Blocked]
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chvdeportes/chvdeportes.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD (Nacional)(Geo-Blocked)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD (Nacional) (Geo-Blocked)
 https://redirector.dps.live/hls/13cl/playlist.m3u8?ChileTv
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD (Nacional)(Opc.2)
-http://201.240.104.137:8000/play/trece/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD (Nacional) (Opc.2)
+http://190.109.31.220:8000/play/a12e/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD (Nacional) (Opc.3)
+http://181.174.231.129:8000/play/a0lk
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/IQV0g8fKimSFNmcRBOrvnOUKGt8LN27CxAekNEOpLUw2SOyoQ22ucYKkx7lCfCJRS-Y" group-title="Chile",13 GO HD (Nacional)
 https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m0SuwMU.png" group-title="Chile", 13 Realidades HD (Nacional)
@@ -880,7 +882,7 @@ https://iptv.bitred.cl/tvn/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN HD (Nacional)[Opc.2]
 http://190.119.112.28:8000/play/a05w/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN HD (Nacional)[Opc.3]
-http://181.225.68.39:20600/play/a03f/index.m3u8
+http://181.79.89.25:8000/play/a031
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN HD (LOCAL)
 http://181.78.121.15:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile", TVN3 HD (Nacional)
@@ -1818,8 +1820,6 @@ http://181.78.121.15:8000/play/a00h/index.m3u8
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="Anime",Anime TV (América Latina)
 https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://televisao.tv/images/anime-tv.jpg" group-title="Anime",Anime TV (BR)
-http://190.108.93.156:1234/play/estr/index.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/209474.png?1794536202" group-title="Anime",Delmi
 https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/210634.png?1794536393" group-title="Anime",Delmi TV
@@ -1834,16 +1834,6 @@ https://janimotion.com/hls/janimotion/index.m3u8
 http://146.19.49.197:81/live/loco.m3u8
 #EXTINF:-1 tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Segunda señal [No 24/7]
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Sereno TV [No 24/7]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://serenotv.com/canal/canal-locomotion/
-https://serenotv.com/canal-locomotion.m3u8?t=[token]
-#EXTINF:-1 tvg-id="" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion 90 - Sereno TV [No 24/7]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://serenotv.com/canal/canal-locomotion-90/
-https://serenotv.com/canal-locomotion-90.m3u8?t=[token]
 #EXTINF:-1 tvg-logo="http://animezonetv.net/aztv.png" group-title="Anime",AnimeZone TV [No 24/7](América Latina)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
@@ -2395,15 +2385,17 @@ http://200.60.124.25:8000/play/a0kp/index.m3u8
 http://177.93.43.241:4567/play/bollywood
 #EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",OSN TV Movies Holliwood HD
 http://109.127.93.226:50107/play/a019
-#EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.1]
+#EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD
 http://186.148.196.100:8000/play/a01p
 #EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.2]
 http://190.61.101.11:7050/play/a05k/index.m3u8?hls
 #EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD [Opc.3]
 http://190.60.48.150:8000/play/univision/index.m3u8
-#EXTINF:-1 tvg-id="Telemundo.sv" tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Entretenimiento Premium", Telemundo (Internacional) HD  [Opc.1]
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="Entretenimiento Premium",Unimas HD
+http://45.5.117.57:8200/play/a0i6/index.m3u8
+#EXTINF:-1 tvg-id="Telemundo.sv" tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Entretenimiento Premium", Telemundo (Internacional) HD
 http://181.119.177.253:8000/play/a0dh/index.m3u8
-#EXTINF:-1 tvg-id="Telemundo.sv" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo (Internacional) SD  [Opc.2]
+#EXTINF:-1 tvg-id="Telemundo.sv" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo (Internacional) SD [Opc.2]
 http://181.224.255.210:8001/play/a0ot/index.m3u8?hls
 #EXTINF:-1 tvg-id="Telemundo.sv" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo (Internacional) SD [Opc.3]
 http://205.235.6.29:8000/play/a106/index.m3u8?hls
@@ -3217,8 +3209,8 @@ https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/playlist.m3u8
 http://181.66.249.246:8000/play/a0fh/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon HD (Opc.2)
 http://190.60.60.114:8000/play/a036/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon HD (Opc.3)
-http://201.240.104.137:8000/play/niki/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon SD (Opc.3)
+http://38.236.104.254:51002/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.gt" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick JR HD (Opc.1)
 http://138.99.179.64:8000/play/a03y/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.gt" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick JR SD (Opc.2)
@@ -4783,9 +4775,9 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="Locomotion 24/7" tvg-name="Locomotion 24/7" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="JOVENES Y ADULTOS",Locomotion 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="Locomotion 90" tvg-name="Locomotion 90" tvg-logo="https://serenotv.com/wp-content/uploads/2026/11/locomotion-90-127x150.jpg" group-title="JOVENES Y ADULTOS",Locomotion 90
-https://serenotv.com/canal-locomotion-90.m3u8?t=1797705661.xaZWFCPTKPP80Ed5B3tNZU
+https://serenotv.com/canal-locomotion-90.m3u8?t=1797788625.tmra_8S4UtQqv8Cf-vaLWw
 #EXTINF:-1 tvg-id="Locomotion 2" tvg-name="Locomotion 2" tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg" group-title="JOVENES Y ADULTOS",Locomotion 2
-https://serenotv.com/canal-locomotion.m3u8?t=1797705971.Q7A_e_MR0NTe008eni7Evg
+https://serenotv.com/canal-locomotion.m3u8?t=1797788743.tyTYGfO2IySPynvJlRGJnB
 #EXTINF:-1 tvg-id="LocomotionESP" tvg-name="LocomotionESP" tvg-logo="https://i.imgur.com/eq9q8KW.png" group-title="JOVENES Y ADULTOS",LocomotionESP | ND
 https://gateway33.vaughnsoft.net/vl/necrox.m3u8
 #EXTINF:-1 tvg-id="Locomotion" tvg-name="Locomotion" tvg-logo="https://imgur.com/zCUdGLs.png" group-title="JOVENES Y ADULTOS",Locomotion | Republica Dominicana
